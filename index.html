@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEMANTIX — NCB Keynote Backgrounds</title>
+  <style>
+    :root {
+      --bg: #04152e;
+      --card: rgba(8, 34, 74, 0.72);
+      --border: rgba(56, 189, 248, 0.22);
+      --accent-blue: #38bdf8;
+      --accent-red: #e11d2e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #08346e 0%, var(--bg) 55%, #020b1a 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 48px 24px 80px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 48px; }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--accent-blue);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(28px, 4.5vw, 48px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    h1 span {
+      background: linear-gradient(90deg, #38bdf8, #f43f5e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p { color: var(--muted); max-width: 680px; margin: 0 auto; line-height: 1.6; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: rgba(56, 189, 248, 0.55); }
+    .card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: #020b1a;
+    }
+    .card-body { padding: 18px 20px 20px; }
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+      margin-bottom: 6px;
+    }
+    .card h2 { font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 13.5px; color: var(--muted); line-height: 1.5; margin-bottom: 14px; }
+    .actions { display: flex; gap: 10px; }
+    .btn {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: rgba(56, 189, 248, 0.18); }
+    .btn.primary {
+      background: linear-gradient(90deg, #0066b3, #e11d2e);
+      border: none;
+    }
+    .btn.primary:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="pill">SEMANTIX · NCB THEME · APPLE KEYNOTE</div>
+      <h1>Bộ 8 Ảnh Nền <span>Keynote Hi-Tech</span></h1>
+      <p>Toàn bộ ảnh nền thuần 16:9 (không chữ, không logo), bám sát bảng màu NCB (Sapphire Blue · Crimson Red · Pure White) — bấm <strong>Copy Link</strong> để gắn trực tiếp lên web hoặc tải xuống.</p>
+    </header>
+
+    <div class="grid" id="gallery"></div>
+  </div>
+
+  <script>
+    const slides = [
+      { step: "Slide 01", title: "Mở màn", file: "01_opening_bg.jpg", note: "Nửa trên căn giữa (dưới spotlight) — đặt tên sản phẩm SEMANTIX & tagline." },
+      { step: "Slide 02", title: "Hành trình tạo ra Semantix", file: "02_journey_bg.jpg", note: "45% phía trên — kể hành trình từ hỗn loạn dữ liệu sang chuẩn hóa." },
+      { step: "Slide 03", title: "Tính năng siêu việt", file: "03_features_bg.jpg", note: "65% không gian mở phía trên lõi kim cương AI — trình bày các tính năng nổi bật." },
+      { step: "Slide 04", title: "Công sức rèn giũa", file: "04_effort_bg.jpg", note: "Nửa trái (~48%) — nêu nỗ lực, số vòng kiểm thử và tinh thần đội ngũ." },
+      { step: "Slide 05", title: "Kết quả tăng trưởng vượt bậc", file: "05_growth_bg.jpg", note: "Nửa trái (~45%) — đặt KPI tăng trưởng người dùng và số lượt truy vấn." },
+      { step: "Slide 05b", title: "Độ tín nhiệm tăng vọt", file: "05b_trust_bg.jpg", note: "Nửa trái (~48%) — khẳng định độ tin cậy, kiểm chứng kết quả và niềm tin lãnh đạo." },
+      { step: "Slide 06", title: "Vision 2027: Vỡ òa bùng nổ", file: "06_vision_2027_bg.jpg", note: "Chính giữa tâm vòng nổ — đặt tiêu đề VISION 2027 nổi bật." },
+      { step: "Slide 07", title: "Lời cảm ơn những người đóng góp", file: "07_thank_you_bg.jpg", note: "Nửa trên (~55%) — lời tri ân và danh sách các thành viên đóng góp." }
+    ];
+
+    const gallery = document.getElementById("gallery");
+    slides.forEach((s) => {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <a href="./${s.file}" target="_blank"><img src="./${s.file}" alt="${s.title}" loading="lazy" /></a>
+        <div class="card-body">
+          <div class="tag">${s.step} · ${s.file}</div>
+          <h2>${s.title}</h2>
+          <p>${s.note}</p>
+          <div class="actions">
+            <a class="btn primary" href="./${s.file}" target="_blank">Mở ảnh gốc</a>
+            <button class="btn" onclick="copyUrl('${s.file}', this)">Copy Link</button>
+          </div>
+        </div>
+      `;
+      gallery.appendChild(card);
+    });
+
+    function copyUrl(file, btn) {
+      const url = new URL(file, window.location.href).href;
+      navigator.clipboard.writeText(url).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "Đã copy!";
+        setTimeout(() => (btn.textContent = old), 1500);
+      });
+    }
+  </script>
+</body>
+</html>
